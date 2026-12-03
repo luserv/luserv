@@ -46,6 +46,32 @@
     <meta name="twitter:image" content="https://treis.cc/og.jpg" />
     <meta name="twitter:title" content="trace, by Vidal | Web apps that leave a trace" />
     <meta name="twitter:description" content="Web application developer building apps with Go, TypeScript, SvelteKit and PostgreSQL, from the data model to production. Web apps that leave a trace." />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://treis.cc/#website",
+            "url": "https://treis.cc/",
+            "name": "trace, by Vidal",
+            "publisher": { "@id": "https://treis.cc/#person" }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://treis.cc/#person",
+            "name": "Vidal",
+            "url": "https://treis.cc/",
+            "jobTitle": "Web Application Developer",
+            "sameAs": [
+              "https://github.com/luserv",
+              "https://www.instagram.com/luser.v2/",
+              "https://www.facebook.com/profile.php?id=61579794090838"
+            ]
+          }
+        ]
+      }
+    </script>
     %sveltekit.head%
   </head>
   <body data-sveltekit-preload-data="hover">
