@@ -7,6 +7,7 @@
   import ShowcaseSection from '$sections/ShowcaseSection.svelte';
   import Contact from '$sections/Contact.svelte';
   import Footer from '$sections/Footer.svelte';
+  import WhatsAppButton from '$components/WhatsAppButton.svelte';
   import { clientNavLinks } from '$lib/clientNav';
 </script>
 
@@ -15,5 +16,8 @@
 <PageIntro title={t('clients.home.h1')} intro={t('clients.home.intro')} />
 <ClientEntries />
 <ShowcaseSection />
-<Contact />
-<Footer />
+<Contact whatsappMessage={t('clients.home.whatsappMessage')} />
+<div class="pb-20">
+  <Footer />
+</div>
+<WhatsAppButton message={t('clients.home.whatsappMessage')} variant="floating" />

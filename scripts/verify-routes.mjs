@@ -87,6 +87,22 @@ for (const [path, title, h1] of spanish) {
   });
 }
 
+const messagesByPath = {
+  '/es': 'Hola, vi treis.cc y quiero información sobre sus servicios.',
+  '/es/instituciones': 'Hola, vi treis.cc y quiero información sobre sistemas para mi institución.',
+  '/es/negocios': 'Hola, vi treis.cc y quiero una página web para mi negocio.'
+};
+for (const [path, message] of Object.entries(messagesByPath)) {
+  await check(`whatsapp ${path}`, async () => {
+    const html = await page(path);
+    const url = `https://wa.me/593963299948?text=${encodeURIComponent(message)}`;
+    assert.equal(html.split(`href="${url}"`).length - 1, 2, 'floating and inline links');
+  });
+}
+await check('whatsapp absent on /en', async () => {
+  assert.doesNotMatch(await page('/en'), /wa\.me/);
+});
+
 if (failures.length) {
   console.error(failures.join('\n'));
   process.exit(1);

@@ -3,6 +3,9 @@
   import emailjs from '@emailjs/browser';
   import TitleHeader from '$components/TitleHeader.svelte';
   import { CircleCheck, CircleAlert } from '@lucide/svelte';
+  import WhatsAppButton from '$components/WhatsAppButton.svelte';
+
+  let { whatsappMessage }: { whatsappMessage?: string } = $props();
 
   let formEl: HTMLFormElement;
   let loading = $state(false);
@@ -43,6 +46,11 @@
 <section id="contact" class="flex-center section-padding">
   <div class="w-full h-full md:px-10 px-5">
     <TitleHeader title={t('contact.title')} sub={t('contact.sub')} />
+    {#if whatsappMessage}
+      <div class="mt-10 flex justify-center">
+        <WhatsAppButton message={whatsappMessage} variant="inline" />
+      </div>
+    {/if}
     <div class="mt-16 mx-auto w-full max-w-2xl">
       <div>
         <div class="flex-center card-border rounded-xl p-10">

@@ -5,6 +5,7 @@
   import PageIntro from '$sections/PageIntro.svelte';
   import Contact from '$sections/Contact.svelte';
   import Footer from '$sections/Footer.svelte';
+  import WhatsAppButton from '$components/WhatsAppButton.svelte';
   import { clientNavLinks } from '$lib/clientNav';
   import { ExternalLink } from '@lucide/svelte';
 
@@ -50,5 +51,8 @@
   </ul>
 </section>
 
-<Contact />
-<Footer />
+<Contact whatsappMessage={t(`clients.${kind}.whatsappMessage`)} />
+<div class="pb-20">
+  <Footer />
+</div>
+<WhatsAppButton message={t(`clients.${kind}.whatsappMessage`)} variant="floating" />

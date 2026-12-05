@@ -282,8 +282,10 @@
     "clients": {
         "nav": { "instituciones": "Instituciones", "negocios": "Negocios", "contacto": "Contacto" },
         "servicesTitle": "Qué puedo hacer",
+        "whatsapp": { "label": "Escribir por WhatsApp" },
         "home": {
             "h1": "Apps web que dejan rastro",
+            "whatsappMessage": "Hola, vi treis.cc y quiero información sobre sus servicios.",
             "intro": "trace es desarrollo web desde Macas, Ecuador: sistemas y páginas con datos confiables y un historial claro de cada cambio.",
             "entries": [
                 { "title": "Para instituciones", "desc": "Inventarios, sitios institucionales y reportes con evidencia.", "href": "/es/instituciones" },
@@ -291,6 +293,7 @@
             ]
         },
         "instituciones": {
+            "whatsappMessage": "Hola, vi treis.cc y quiero información sobre sistemas para mi institución.",
             "title": "Sistemas web para instituciones en Morona Santiago | trace",
             "description": "Inventario y custodia de activos, sitios institucionales y reportes con evidencia para instituciones de Macas y Morona Santiago.",
             "h1": "Sistemas web con historial de cada cambio",
@@ -308,6 +311,7 @@
             ]
         },
         "negocios": {
+            "whatsappMessage": "Hola, vi treis.cc y quiero una página web para mi negocio.",
             "title": "Páginas web para negocios en Macas | trace",
             "description": "Página informativa, catálogo con pedidos por WhatsApp o un sistema a medida para tu negocio en Macas.",
             "h1": "Tu negocio en internet, con pedidos por WhatsApp",
