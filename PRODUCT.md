@@ -6,11 +6,13 @@ brand
 
 ## Users
 
-Recruiters and hiring managers at remote-friendly companies (LatAm-eligible roles). They skim: a few minutes, often on a laptop between other candidates, deciding whether this developer has shipped real, deployed work. Job to be done: verify credibility fast (live links, real stack, clear scope) and decide to make contact.
+Primary: clients in Macas and Morona Santiago, Ecuador. Institutions go to `/es/instituciones`, local businesses to `/es/negocios`; both contact over WhatsApp. Job to be done: understand what trace builds for them, see real work and send a message.
+
+Secondary (English portfolio at `/en`): recruiters and hiring managers at remote-friendly companies (LatAm-eligible roles). They skim: a few minutes, often on a laptop between other candidates, deciding whether this developer has shipped real, deployed work. Job to be done: verify credibility fast (live links, real stack, clear scope) and decide to make contact.
 
 ## Product Purpose
 
-Personal portfolio for a full-stack developer (Go, SvelteKit, PostgreSQL, Next.js) who builds products end to end, from offline-first apps to deployed web systems. It exists to turn a skim into an email. Success: a visitor opens a live project and sends a message.
+Site for trace, a web development brand in Macas: the Spanish pages win clients. The English pages remain a personal portfolio for a full-stack developer (Go, SvelteKit, PostgreSQL, Next.js) who builds products end to end, from offline-first apps to deployed web systems. It exists to turn a skim into an email. Success: a visitor opens a live project and sends a message.
 
 ## Brand Personality
 

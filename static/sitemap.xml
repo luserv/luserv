@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://treis.cc/</loc>
+    <loc>https://treis.cc/es</loc>
+  </url>
+  <url>
+    <loc>https://treis.cc/es/instituciones</loc>
+  </url>
+  <url>
+    <loc>https://treis.cc/es/negocios</loc>
+  </url>
+  <url>
+    <loc>https://treis.cc/en</loc>
   </url>
 </urlset>

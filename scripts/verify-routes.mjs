@@ -103,6 +103,29 @@ await check('whatsapp absent on /en', async () => {
   assert.doesNotMatch(await page('/en'), /wa\.me/);
 });
 
+await check('structured data', async () => {
+  const html = await page('/es');
+  const graph = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])['@graph'];
+  const business = graph.find((n) => n['@type'] === 'ProfessionalService');
+  assert.ok(business, 'ProfessionalService node');
+  assert.equal(business['@id'], 'https://treis.cc/#business');
+  assert.equal(business.name, 'trace');
+  assert.equal(business.url, 'https://treis.cc/es');
+  assert.equal(business.telephone, '+593963299948');
+  assert.equal(business.address.addressLocality, 'Macas');
+  assert.equal(business.address.addressRegion, 'Morona Santiago');
+  assert.equal(business.address.addressCountry, 'EC');
+  assert.equal(business.address.streetAddress, undefined);
+  assert.equal(business.founder['@id'], 'https://treis.cc/#person');
+});
+
+await check('sitemap', async () => {
+  const res = await get('/sitemap.xml');
+  assert.equal(res.status, 200);
+  const locs = [...(await res.text()).matchAll(/<loc>([^<]*)<\/loc>/g)].map((m) => m[1]);
+  assert.deepEqual(locs, ['/es', '/es/instituciones', '/es/negocios', '/en'].map((p) => `https://treis.cc${p}`));
+});
+
 if (failures.length) {
   console.error(failures.join('\n'));
   process.exit(1);
