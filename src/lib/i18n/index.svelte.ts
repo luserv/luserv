@@ -6,8 +6,8 @@ export function getLocale(): Locale {
   return _locale;
 }
 
-export function setLocale(locale: Locale) {
-  _locale = locale;
+// Remembers the visitor's choice for `/`. It does not re-render: a page's language comes from its URL.
+export function saveLocale(locale: Locale) {
   if (typeof document !== 'undefined') {
     document.cookie = `locale=${locale};path=/;max-age=${60 * 60 * 24 * 365}`;
   }
@@ -16,10 +16,6 @@ export function setLocale(locale: Locale) {
 // Applies the locale resolved on the server (cookie, then Accept-Language).
 export function initLocale(locale: string) {
   if (isValidLocale(locale)) _locale = locale;
-}
-
-export function toggleLocale() {
-  setLocale(_locale === 'en-US' ? 'es-ES' : 'en-US');
 }
 
 function lookup(path: string, locale: Locale): string {

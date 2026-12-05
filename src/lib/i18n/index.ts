@@ -1,1 +1,1 @@
-export { getLocale, setLocale, initLocale, toggleLocale, t, tRaw } from './index.svelte';
+export { getLocale, saveLocale, initLocale, t, tRaw } from './index.svelte';

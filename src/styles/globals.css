@@ -369,6 +369,19 @@ section {
     }
   }
 
+  /* Below xl the arrow stays visible, so the contact label gets its own space and may wrap. */
+  #contact .cta-button {
+    @apply pr-16 xl:pr-4;
+
+    .text {
+      @apply translate-x-0 text-center group-hover:translate-x-0;
+    }
+
+    .arrow-wrapper {
+      @apply right-3 xl:right-10;
+    }
+  }
+
   .card-border {
     @apply border border-black-50 bg-black-100;
   }

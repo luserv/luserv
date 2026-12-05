@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { t, getLocale, setLocale } from '$lib/i18n';
+  import { t, getLocale, saveLocale } from '$lib/i18n';
   import { locales } from '$lib/i18n/locales';
   import { navLinks } from '$lib/constants';
   import { Languages } from '@lucide/svelte';
@@ -57,7 +57,7 @@
               data-sveltekit-reload
               class="lang-option {getLocale() === code ? 'is-active' : ''}"
               aria-current={getLocale() === code ? 'true' : undefined}
-              onclick={() => setLocale(code)}
+              onclick={() => saveLocale(code)}
             >
               {label}
             </a>
