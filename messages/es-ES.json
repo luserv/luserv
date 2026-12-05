@@ -278,5 +278,51 @@
     },
     "footer": {
         "rights": "Todos los derechos reservados."
+    },
+    "clients": {
+        "nav": { "instituciones": "Instituciones", "negocios": "Negocios", "contacto": "Contacto" },
+        "servicesTitle": "Qué puedo hacer",
+        "home": {
+            "h1": "Apps web que dejan rastro",
+            "intro": "trace es desarrollo web desde Macas, Ecuador: sistemas y páginas con datos confiables y un historial claro de cada cambio.",
+            "entries": [
+                { "title": "Para instituciones", "desc": "Inventarios, sitios institucionales y reportes con evidencia.", "href": "/es/instituciones" },
+                { "title": "Para tu negocio", "desc": "Tu página, tu catálogo o un sistema a la medida de cómo trabajas.", "href": "/es/negocios" }
+            ]
+        },
+        "instituciones": {
+            "title": "Sistemas web para instituciones en Morona Santiago | trace",
+            "description": "Inventario y custodia de activos, sitios institucionales y reportes con evidencia para instituciones de Macas y Morona Santiago.",
+            "h1": "Sistemas web con historial de cada cambio",
+            "intro": "Para instituciones que necesitan saber qué cambió, cuándo y quién lo tiene a cargo.",
+            "services": [
+                { "title": "Inventario y custodia de activos", "desc": "Activos, custodios y ubicaciones, con el historial de cada traspaso." },
+                { "title": "Sitios institucionales", "desc": "Sitios con la información de tu institución o carrera, en español y en inglés si lo necesitas." },
+                { "title": "Reportes con evidencia", "desc": "Reportes desde el móvil con foto como respaldo y un historial para revisar." }
+            ],
+            "proofTitle": "Proyectos que lo respaldan",
+            "proof": [
+                { "name": "Parque Informático", "desc": "Sistema de gestión de activos informáticos para el GPMS en Morona Santiago: activos, custodios, ubicaciones y usuarios, con historial completo de traspasos y páginas de consulta pública.", "href": "https://informaticpark.systempwa.workers.dev/login" },
+                { "name": "tims, carrera de TI de la ESPOCH", "desc": "Sitio oficial de la carrera de Ingeniería en Tecnologías de la Información de la ESPOCH, sede Morona Santiago, con secciones de horarios, club, consejo estudiantil y docentes en español e inglés.", "href": "https://timacas.vercel.app" },
+                { "name": "Clean Classroom Reporter", "desc": "Los presidentes de curso reportan si un aula está limpia o sucia escaneando el código QR de la puerta, con foto obligatoria como evidencia cuando está sucia.", "href": "https://clean-classroom-reporter.pages.dev" }
+            ]
+        },
+        "negocios": {
+            "title": "Páginas web para negocios en Macas | trace",
+            "description": "Página informativa, catálogo con pedidos por WhatsApp o un sistema a medida para tu negocio en Macas.",
+            "h1": "Tu negocio en internet, con pedidos por WhatsApp",
+            "intro": "Desde una página sencilla hasta un sistema que ordene tu trabajo diario.",
+            "services": [
+                { "title": "Página informativa", "desc": "Quién eres, qué ofreces, dónde estás y cómo escribirte." },
+                { "title": "Catálogo con pedido por WhatsApp", "desc": "Tus productos a la vista y el pedido llega a tu WhatsApp." },
+                { "title": "Sistema a medida", "desc": "Inventario, citas o cobros, según cómo trabaja tu negocio." }
+            ],
+            "proofTitle": "Productos propios",
+            "proof": [
+                { "name": "Planner", "desc": "Planificador de tareas con temporizadores visuales, horario de clases y planificación del día.", "href": "https://planner-etr.pages.dev" },
+                { "name": "Contacts", "desc": "SaaS de gestión de contactos con Go, SvelteKit y PostgreSQL.", "href": "https://contacts-9m7.pages.dev" },
+                { "name": "Chiro", "desc": "App de finanzas personales para registrar gastos, definir presupuestos y gestionar préstamos.", "href": "https://chiro-4rs.pages.dev" }
+            ]
+        }
     }
 }

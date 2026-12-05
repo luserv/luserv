@@ -64,6 +64,29 @@ for (const [path, lang, title, header] of [
   });
 }
 
+const spanish = [
+  ['/es', 'trace | Desarrollo web en Macas, Ecuador', 'Apps web que dejan rastro'],
+  ['/es/instituciones', 'Sistemas web para instituciones en Morona Santiago | trace', 'Sistemas web con historial de cada cambio'],
+  ['/es/negocios', 'Páginas web para negocios en Macas | trace', 'Tu negocio en internet, con pedidos por WhatsApp']
+];
+for (const [path, title, h1] of spanish) {
+  await check(`client page ${path}`, async () => {
+    const html = await page(path);
+    assert.deepEqual(titles(html), [title]);
+    assert.match(html, /<html lang="es"/);
+    assert.deepEqual(canonicals(html), [`https://treis.cc${path}`]);
+    const headings = [...html.matchAll(/<h1[^>]*>([\s\S]*?)<\/h1>/g)].map((m) => m[1].replace(/<[^>]*>/g, '').trim());
+    assert.deepEqual(headings, [h1]);
+    if (path === '/es') {
+      assert.match(html, /href="\/es\/instituciones"/);
+      assert.match(html, /href="\/es\/negocios"/);
+    } else {
+      assert.deepEqual(hreflangs(html), {});
+    }
+    assert.doesNotMatch(html, /clients\./, 'untranslated key');
+  });
+}
+
 if (failures.length) {
   console.error(failures.join('\n'));
   process.exit(1);
