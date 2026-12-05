@@ -16,7 +16,7 @@
     },
     "LocaleLayout": {
         "title": "trace | Web Application Developer by Vidal",
-        "description": "Full-stack developer specializing in Next.js, NestJS, Node.js, PostgreSQL, and cloud infrastructure.",
+        "description": "Web application developer building apps with Go, TypeScript, SvelteKit and PostgreSQL, from the data model to production. Web apps that leave a trace.",
         "keywords": "trace, vidal, web applications, go, sveltekit, nextjs, nestjs, postgresql, typescript"
     },
     "home": {

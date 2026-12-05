@@ -1,3 +1,6 @@
+// Production origin, used for canonical and alternate URLs.
+export const SITE_URL = 'https://treis.cc';
+
 export const navLinks = [
   { name: 'Work', link: '#work' },
   { name: 'Experience', link: '#experience' },

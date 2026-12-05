@@ -1,0 +1,71 @@
+// End-to-end checks against a running build: node scripts/verify-routes.mjs <baseUrl>
+import assert from 'node:assert/strict';
+
+const base = process.argv[2];
+if (!base) throw new Error('usage: node scripts/verify-routes.mjs <baseUrl>');
+
+const get = (path, headers = {}) => fetch(base + path, { redirect: 'manual', headers });
+const failures = [];
+async function check(name, fn) {
+  try {
+    await fn();
+  } catch (error) {
+    failures.push(`${name}: ${error.message.split('\n').slice(0, 4).join(' ')}`);
+  }
+}
+
+async function page(path, headers) {
+  const res = await get(path, headers);
+  assert.equal(res.status, 200, `${path} status`);
+  return res.text();
+}
+
+const titles = (html) => [...html.matchAll(/<title>([^<]*)<\/title>/g)].map((m) => m[1]);
+const canonicals = (html) => [...html.matchAll(/<link rel="canonical" href="([^"]*)"/g)].map((m) => m[1]);
+const hreflangs = (html) =>
+  Object.fromEntries([...html.matchAll(/<link rel="alternate" hreflang="([^"]*)" href="([^"]*)"/g)].map((m) => [m[1], m[2]]));
+const alternates = { es: 'https://treis.cc/es', en: 'https://treis.cc/en', 'x-default': 'https://treis.cc/' };
+
+await check('root without headers', async () => {
+  const res = await get('/', { 'accept-language': '' });
+  assert.equal(res.status, 302);
+  assert.equal(res.headers.get('location'), '/es');
+  assert.match(res.headers.get('cache-control') ?? '', /private/);
+  assert.match(res.headers.get('vary') ?? '', /Cookie/i);
+  assert.match(res.headers.get('vary') ?? '', /Accept-Language/i);
+});
+
+await check('root keeps query', async () => {
+  const res = await get('/?utm_source=x', { 'accept-language': 'en' });
+  assert.equal(res.status, 302);
+  assert.equal(res.headers.get('location'), '/en?utm_source=x');
+});
+
+for (const [from, to] of [['/es-ES', '/es'], ['/en-US', '/en']]) {
+  await check(`legacy ${from}`, async () => {
+    const res = await get(from);
+    assert.equal(res.status, 308);
+    assert.equal(res.headers.get('location'), to);
+  });
+}
+
+for (const [path, lang, title, header] of [
+  ['/es', 'es', 'trace | Desarrollo web en Macas, Ecuador', 'en'],
+  ['/en', 'en', 'trace | Web Application Developer by Vidal', 'es']
+]) {
+  await check(`page ${path}`, async () => {
+    const html = await page(path, { 'accept-language': header, cookie: `locale=${header === 'en' ? 'en-US' : 'es-ES'}` });
+    assert.match(html, new RegExp(`<html lang="${lang}"`));
+    assert.deepEqual(titles(html), [title]);
+    assert.deepEqual(canonicals(html), [`https://treis.cc${path}`]);
+    assert.deepEqual(hreflangs(html), alternates);
+    assert.match(html, /GTM-WJRHX2C5/);
+    assert.match(html, /google-site-verification/);
+  });
+}
+
+if (failures.length) {
+  console.error(failures.join('\n'));
+  process.exit(1);
+}
+console.log('routes ok');

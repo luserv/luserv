@@ -1,29 +1,39 @@
 import { redirect, type Handle } from '@sveltejs/kit';
-import { detectLocale, locales } from '$lib/i18n/locales';
-
-// Legacy Next.js URLs were prefixed with the locale (e.g. /es-ES).
-const legacyLocalePrefix = new RegExp(`^/(${locales.map((l) => l.code).join('|')})(/.*)?$`);
+import { detectLocale } from '$lib/i18n/locales';
+import { legacyTarget, localeFromPath, rootTarget } from '$lib/i18n/routing';
 
 export const handle: Handle = async ({ event, resolve }) => {
-  const legacy = event.url.pathname.match(legacyLocalePrefix);
+  const { pathname, search } = event.url;
+  const cookieHeader = event.request.headers.get('cookie');
+  const acceptLanguage = event.request.headers.get('accept-language');
+
+  // Legacy locale-prefixed URLs (e.g. /es-ES).
+  const legacy = legacyTarget(pathname);
   if (legacy) {
-    event.cookies.set('locale', legacy[1], {
+    event.cookies.set('locale', pathname.split('/')[1], {
       path: '/',
       maxAge: 60 * 60 * 24 * 365,
       httpOnly: false
     });
-    redirect(308, `${legacy[2] ?? '/'}${event.url.search}`);
+    redirect(308, `${legacy}${search}`);
   }
 
-  const cookieHeader = event.request.headers.get('cookie');
-  const acceptLanguage = event.request.headers.get('accept-language');
-  const detected = detectLocale(cookieHeader, acceptLanguage);
+  // `/` has no page of its own. Temporary and private: the target depends on the visitor.
+  if (pathname === '/') {
+    return new Response(null, {
+      status: 302,
+      headers: {
+        location: `${rootTarget(cookieHeader, acceptLanguage)}${search}`,
+        'cache-control': 'private, no-store',
+        vary: 'Cookie, Accept-Language'
+      }
+    });
+  }
 
-  event.locals.locale = detected;
+  const locale = localeFromPath(pathname) ?? detectLocale(cookieHeader, acceptLanguage);
+  event.locals.locale = locale;
 
-  const response = await resolve(event, {
-    transformPageChunk: ({ html }) => html.replace('%lang%', detected.split('-')[0])
+  return resolve(event, {
+    transformPageChunk: ({ html }) => html.replace('%lang%', locale.split('-')[0])
   });
-
-  return response;
 };
