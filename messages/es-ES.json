@@ -181,6 +181,15 @@
                     "Vista de administración con el historial completo de reportes, las fotos de evidencia y el reporte anterior de cada uno sucio; las fotos se comprimen en el navegador a menos de 1 MB antes de subirse.",
                     "Construida con SvelteKit (Svelte 5, TypeScript) en Cloudflare Pages y Supabase (Auth, Postgres con RLS, Storage privado). La regla de evidencia y el historial se aplican en la base de datos, y la interfaz está en español e inglés."
                 ]
+            },
+            {
+                "title": "Trámites — sistema de trámites ciudadanos en Azure",
+                "date": "Diciembre de 2026",
+                "responsibilities": [
+                    "App web para enviar solicitudes, permisos y reclamos a una institución pública y seguirlos con un código privado. Los funcionarios revisan cada caso, y cada cambio de estado queda registrado con fecha y autor.",
+                    "Las cédulas se guardan cifradas, con la clave en Azure Key Vault. Los funcionarios entran con Microsoft Entra ID y necesitan un rol; la app llega a Azure SQL por un endpoint privado, sin contraseñas.",
+                    "Construida con Java 21, Spring Boot 4 y Svelte 5. Toda la infraestructura de Azure es código en Terraform; se desplegó y se probó de punta a punta en diciembre de 2026. Proyecto de demostración con datos de ejemplo."
+                ]
             }
         ],
         "visitSite": "Ver sitio",
@@ -198,6 +207,7 @@
                     "TypeScript",
                     "NestJS",
                     "FastAPI",
+                    "Java (Spring Boot)",
                     "PHP"
                 ]
             },
@@ -233,6 +243,7 @@
                     "Cloudflare",
                     "Vercel",
                     "Google Cloud",
+                    "Terraform (Azure)",
                     "Docker Compose",
                     "nginx y Let's Encrypt"
                 ]

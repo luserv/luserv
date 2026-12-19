@@ -44,7 +44,8 @@ export const projectImageSizes: Record<string, [number, number]> = {
   '/images/projects/cleanclassroom.webp': [1280, 800],
   '/images/projects/frontend-mentor.webp': [1200, 750],
   '/images/projects/informaticpark.webp': [1200, 750],
-  '/images/projects/tims.webp': [1200, 750]
+  '/images/projects/tims.webp': [1200, 750],
+  '/images/projects/tramites.webp': [1280, 800]
 };
 
 export const expCards = [
@@ -235,6 +236,18 @@ export const expCards = [
       'Micro app where class presidents report whether a classroom is clean or dirty by scanning the QR code on its door, with a photo required as evidence when it is dirty.',
       'Admin view with the full report history, evidence photos and the previous report for each dirty one; photos are compressed in the browser to under 1 MB before upload.',
       'Built with SvelteKit (Svelte 5, TypeScript) on Cloudflare Pages and Supabase (Auth, Postgres with RLS, private Storage). The evidence rule and report history are enforced in the database, and the UI is available in Spanish and English.'
+    ]
+  },
+  {
+    imgPaths: ['/images/projects/tramites.webp'],
+    icon: 'siSpringboot',
+    color: '#6DB33F',
+    title: 'Trámites — citizen requests system on Azure',
+    date: 'December 2026',
+    responsibilities: [
+      'Web app to send requests, permits and complaints to a public institution and follow them with a private code. Staff review each case, and every status change is recorded with its date and author.',
+      'National ID numbers are stored encrypted, with the key in Azure Key Vault. Staff sign in with Microsoft Entra ID and need a role; the app reaches Azure SQL through a private endpoint, without passwords.',
+      'Built with Java 21, Spring Boot 4 and Svelte 5. All the Azure infrastructure is Terraform code; it was deployed and tested end to end in December 2026. Demo project with sample data.'
     ]
   }
 ];

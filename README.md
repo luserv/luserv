@@ -36,6 +36,8 @@
 
 ### Source available
 
+- [**Trámites**](https://github.com/luserv/jav): citizen requests system with private tracking codes, encrypted ID numbers and a full status history. Deployed on Azure with Terraform, December 2026.
+  <br><sub>Java 21, Spring Boot 4, Svelte 5, Azure SQL, Key Vault, Microsoft Entra ID, Terraform, Docker</sub>
 - [**grapi**](https://github.com/luserv/grapi): Instagram follower analyzer with gallery and story downloads.
   <br><sub>FastAPI, PostgreSQL, Next.js 15 (migrated from Vue), Docker Compose</sub>
 - [**service-desk**](https://github.com/luserv/service-desk): IT service management portal on iTop with ITIL modules, service catalog and role-based users.
@@ -64,6 +66,7 @@ Chiro, Contacts and Planner deploy the frontend on Cloudflare, the API on Vercel
 - **July 2026 — Scaling to the web.** Both apps rebuilt with a SvelteKit frontend, a Go API and PostgreSQL.
 - **September 2026 — Planner.** Go, SvelteKit 5 and PostgreSQL.
 - **October 2026 — Clean Classroom Reporter.** SvelteKit 5 and Supabase on Cloudflare Pages.
+- **December 2026 — Trámites.** Citizen requests system with Spring Boot and Svelte, deployed on Azure with Terraform.
 
 ## Tech stack
 
