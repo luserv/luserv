@@ -1,34 +1,34 @@
 {
     "Manifest": {
-        "name": "trace - Portfolio"
+        "name": "trace"
     },
     "navbar": {
         "home": "Home",
-        "work": "Work",
-        "experience": "Experience",
+        "work": "Partners",
+        "experience": "Timeline",
         "skills": "Skills",
         "contact": "Contact",
-        "contactMe": "Contact me",
+        "contactMe": "Contact us",
         "themeLabel": "Theme",
         "themeSystem": "System",
         "themeLight": "Light",
         "themeDark": "Dark"
     },
     "LocaleLayout": {
-        "title": "trace | Web Application Developer by Vidal",
-        "description": "Web application developer building apps with Go, TypeScript, SvelteKit and PostgreSQL, from the data model to production. Web apps that leave a trace.",
-        "keywords": "trace, vidal, web applications, go, sveltekit, nextjs, nestjs, postgresql, typescript"
+        "title": "trace | Web applications that leave a trace",
+        "description": "trace builds web applications with Go, TypeScript, SvelteKit and PostgreSQL, from the data model to production. Web apps that leave a trace.",
+        "keywords": "trace, web applications, go, sveltekit, nextjs, nestjs, postgresql, typescript"
     },
     "home": {
         "title": "trace - Web apps that leave a trace",
-        "welcomeMessage": "Welcome to my portfolio!"
+        "welcomeMessage": "Welcome to trace!"
     },
     "hero": {
         "line1": "Shaping",
         "line2": "into Real Projects",
         "line3": "that Deliver Results",
-        "description": "I am Vidal. Web apps that leave a trace: reliable data and a clear history of every change, built with Go, SvelteKit and PostgreSQL, from the model to production.",
-        "cta": "See My Work",
+        "description": "We are trace. Web apps that leave a trace: reliable data and a clear history of every change, built with Go, SvelteKit and PostgreSQL, from the model to production.",
+        "cta": "See Our Partners",
         "words": [
             "Ideas",
             "Concepts",
@@ -39,7 +39,7 @@
             "Designs",
             "Code"
         ],
-        "contactCta": "Email me"
+        "contactCta": "Email us"
     },
     "showcase": {
         "project1Title": "Chiro: Personal Finance App for Expenses, Budgets and Loans",
@@ -60,14 +60,14 @@
             },
             {
                 "title": "End-to-end",
-                "desc": "Frontend, API, database and deployment, all owned by me."
+                "desc": "Frontend, API, database and deployment, all handled by trace."
             }
         ]
     },
     "experience": {
-        "title": "Projects & Learning Journey",
-        "sub": "How my projects evolved",
-        "responsibilities": "What I built",
+        "title": "Partners",
+        "sub": "How our partners evolved with trace",
+        "responsibilities": "What we built",
         "cards": [
             {
                 "title": "Contacts — offline-first contacts app",
@@ -162,7 +162,7 @@
                 "responsibilities": [
                     "Rebuilt Chiro and Contacts as web apps with a SvelteKit frontend, a Go API and PostgreSQL.",
                     "Deployed the frontend on Cloudflare, the API on Vercel and the database on Supabase.",
-                    "All projects remain active and maintained."
+                    "All partners remain active and maintained."
                 ]
             },
             {
@@ -188,7 +188,7 @@
     },
     "techStack": {
         "title": "Skills and stack",
-        "sub": "What I work with",
+        "sub": "What we work with",
         "skillsTitle": "Core stack",
         "categories": [
             {
@@ -263,7 +263,7 @@
     },
     "contact": {
         "title": "Get in touch",
-        "sub": "Hiring or have a project? Write to me.",
+        "sub": "Have a project or want to become a partner? Write to us.",
         "nameLabel": "Name",
         "namePlaceholder": "Your name",
         "emailLabel": "Email",
@@ -272,9 +272,9 @@
         "messagePlaceholder": "What would you like to talk about?",
         "sending": "Sending…",
         "send": "Send message",
-        "privacy": "I only use your details to reply to your message. They are sent through EmailJS and never shared with anyone else.",
-        "success": "Message sent! I will get back to you as soon as possible.",
-        "error": "Your message could not be sent. Please try again or email me at u3.dev@icloud.com."
+        "privacy": "We only use your details to reply to your message. They are sent through EmailJS and never shared with anyone else.",
+        "success": "Message sent! We will get back to you as soon as possible.",
+        "error": "Your message could not be sent. Please try again or email us at u3.dev@icloud.com."
     },
     "footer": {
         "rights": "All rights reserved."

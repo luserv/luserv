@@ -6,13 +6,13 @@ brand
 
 ## Users
 
-Primary: clients in Macas and Morona Santiago, Ecuador. Institutions go to `/es/instituciones`, local businesses to `/es/negocios`; both contact over WhatsApp. Job to be done: understand what trace builds for them, see real work and send a message.
+Primary: clients in Macas and Morona Santiago, Ecuador. Institutions go to `/es/instituciones`, local businesses to `/es/negocios`; both contact over WhatsApp. Job to be done: understand what trace builds for them, see its partners and send a message.
 
-Secondary (English portfolio at `/en`): recruiters and hiring managers at remote-friendly companies (LatAm-eligible roles). They skim: a few minutes, often on a laptop between other candidates, deciding whether this developer has shipped real, deployed work. Job to be done: verify credibility fast (live links, real stack, clear scope) and decide to make contact.
+Secondary (English site at `/en`): international clients and prospective partners. They skim for a few minutes, deciding whether trace ships real, deployed work. Job to be done: verify credibility fast (live partner links, real stack, clear scope) and decide to make contact.
 
 ## Product Purpose
 
-Site for trace, a web development brand in Macas: the Spanish pages win clients. The English pages remain a personal portfolio for a full-stack developer (Go, SvelteKit, PostgreSQL, Next.js) who builds products end to end, from offline-first apps to deployed web systems. It exists to turn a skim into an email. Success: a visitor opens a live project and sends a message.
+Site for trace, a web development brand in Macas that owns this repo. The Spanish pages win local clients; the English pages present trace to international clients. The products trace has built (Chiro, Contacts, Planner, Parque Informático, Clean Classroom Reporter and the rest) are presented as trace partners, not as personal projects. It exists to turn a skim into a message. Success: a visitor opens a live partner and sends a message.
 
 ## Brand Personality
 
@@ -20,7 +20,7 @@ Precise, technical, calm. Confident without shouting; the work carries the claim
 
 ## Anti-references
 
-- Template dev portfolios: gradient hero, "Hi, I'm X" plus tech-icon grid, identical project cards.
+- Template dev portfolios and agency sites: gradient hero, "Hi, I'm X" plus tech-icon grid, identical project cards.
 - Neon cyberpunk or terminal cosplay: matrix green, glitch text, fake hacker aesthetics.
 - Corporate SaaS gloss: stock gradients, glass cards, buzzword copy.
 
@@ -28,7 +28,7 @@ Precise, technical, calm. Confident without shouting; the work carries the claim
 
 1. Evidence over adjectives: every claim sits next to a live link, a stack or a date.
 2. Calm confidence: restraint and precise detail signal skill more than spectacle.
-3. Skimmable in a minute: hierarchy lets a recruiter reach projects and contact without effort.
+3. Skimmable in a minute: hierarchy lets a visitor reach partners and contact without effort.
 4. Motion and 3D serve content: never block, delay or bury information; honor reduced motion.
 5. Specific, not generic: no template patterns; each section earns its own structure.
 

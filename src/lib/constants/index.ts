@@ -33,7 +33,7 @@ export const deploymentStack = [
   { name: 'Supabase', icon: 'siSupabase', color: '#3FCF8E' }
 ];
 
-// Real project & learning timeline (no formal jobs — see odd/tasks/portfolio-real-content.md).
+// Real partner & learning timeline (no formal jobs — see odd/tasks/portfolio-real-content.md).
 // icon/color follow the same brandIcons lookup as skillChips/deploymentStack.
 // Intrinsic size of each project screenshot. Passed as width/height so the browser
 // reserves the space before the lazy image loads (no layout shift, anchors land right).
@@ -209,7 +209,7 @@ export const expCards = [
     responsibilities: [
       'Rebuilt Chiro and Contacts as web apps with a SvelteKit frontend, a Go API and PostgreSQL.',
       'Deployed the frontend on Cloudflare, the API on Vercel and the database on Supabase.',
-      'All projects remain active and maintained.'
+      'All partners remain active and maintained.'
     ]
   },
   {

@@ -1,6 +1,6 @@
 ---
-name: trace, by Vidal
-description: Dark, flat, bordered portfolio for a web application developer; Mona Sans on graphite with one blue accent. Brand: trace, by Vidal.
+name: trace
+description: Dark, flat, bordered site for trace, a web application brand; Mona Sans on graphite with one blue accent.
 colors:
   trace-blue: "#1793d1"
   graphite-deep: "#0e0e10"
@@ -76,7 +76,7 @@ components:
     padding: "8px 16px"
 ---
 
-# Design System: trace, by Vidal
+# Design System: trace
 
 ## 1. Overview
 

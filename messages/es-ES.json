@@ -1,14 +1,14 @@
 {
     "Manifest": {
-        "name": "trace - Portafolio"
+        "name": "trace"
     },
     "navbar": {
         "home": "Inicio",
-        "work": "Proyectos",
-        "experience": "Experiencia",
+        "work": "Partners",
+        "experience": "Trayectoria",
         "skills": "Habilidades",
         "contact": "Contacto",
-        "contactMe": "Contáctame",
+        "contactMe": "Contáctanos",
         "themeLabel": "Tema",
         "themeSystem": "Sistema",
         "themeLight": "Claro",
@@ -17,18 +17,18 @@
     "LocaleLayout": {
         "title": "trace | Desarrollo web en Macas, Ecuador",
         "description": "Páginas y sistemas web para instituciones y negocios en Macas y Morona Santiago.",
-        "keywords": "trace, vidal, web applications, go, sveltekit, nextjs, nestjs, postgresql, typescript"
+        "keywords": "trace, web applications, go, sveltekit, nextjs, nestjs, postgresql, typescript"
     },
     "home": {
         "title": "trace - Apps web que dejan rastro",
-        "welcomeMessage": "¡Bienvenido a mi portafolio!"
+        "welcomeMessage": "¡Bienvenido a trace!"
     },
     "hero": {
         "line1": "Convirtiendo",
         "line2": "en Proyectos Reales",
         "line3": "que Generan Resultados",
-        "description": "Soy Vidal. Apps web que dejan rastro: datos confiables y un historial claro de cada cambio, con Go, SvelteKit y PostgreSQL, del modelo a producción.",
-        "cta": "Ver Mi Trabajo",
+        "description": "Somos trace. Apps web que dejan rastro: datos confiables y un historial claro de cada cambio, con Go, SvelteKit y PostgreSQL, del modelo a producción.",
+        "cta": "Ver Nuestros Partners",
         "words": [
             "Ideas",
             "Conceptos",
@@ -39,7 +39,7 @@
             "Diseños",
             "Código"
         ],
-        "contactCta": "Escríbeme"
+        "contactCta": "Escríbenos"
     },
     "showcase": {
         "project1Title": "Chiro: app de finanzas personales para gastos, presupuestos y préstamos",
@@ -60,14 +60,14 @@
             },
             {
                 "title": "De punta a punta",
-                "desc": "Frontend, API, base de datos y despliegue, todo a mi cargo."
+                "desc": "Frontend, API, base de datos y despliegue, todo a cargo de trace."
             }
         ]
     },
     "experience": {
-        "title": "Trayectoria de Proyectos y Aprendizaje",
-        "sub": "Cómo evolucionaron mis proyectos",
-        "responsibilities": "Qué construí",
+        "title": "Partners",
+        "sub": "Cómo evolucionaron nuestros partners con trace",
+        "responsibilities": "Qué construimos",
         "cards": [
             {
                 "title": "Contacts — app de contactos offline-first",
@@ -162,7 +162,7 @@
                 "responsibilities": [
                     "Reconstruí Chiro y Contacts como aplicaciones web con un frontend en SvelteKit, una API en Go y PostgreSQL.",
                     "Desplegué el frontend en Cloudflare, la API en Vercel y la base de datos en Supabase.",
-                    "Todos los proyectos siguen activos y mantenidos."
+                    "Todos los partners siguen activos y mantenidos."
                 ]
             },
             {
@@ -188,7 +188,7 @@
     },
     "techStack": {
         "title": "Habilidades y stack",
-        "sub": "Con qué trabajo",
+        "sub": "Con qué trabajamos",
         "skillsTitle": "Stack principal",
         "categories": [
             {
@@ -262,8 +262,8 @@
         ]
     },
     "contact": {
-        "title": "Contáctame",
-        "sub": "¿Buscas a alguien o tienes un proyecto? Escríbeme.",
+        "title": "Contáctanos",
+        "sub": "¿Tienes un proyecto o quieres ser partner? Escríbenos.",
         "nameLabel": "Nombre",
         "namePlaceholder": "Tu nombre",
         "emailLabel": "Correo",
@@ -272,16 +272,16 @@
         "messagePlaceholder": "¿De qué te gustaría hablar?",
         "sending": "Enviando…",
         "send": "Enviar mensaje",
-        "privacy": "Solo uso tus datos para responder tu mensaje. Se envían a través de EmailJS y no los comparto con nadie más.",
-        "success": "¡Mensaje enviado! Te responderé lo antes posible.",
-        "error": "No se pudo enviar tu mensaje. Inténtalo de nuevo o escríbeme a u3.dev@icloud.com."
+        "privacy": "Solo usamos tus datos para responder tu mensaje. Se envían a través de EmailJS y no los compartimos con nadie más.",
+        "success": "¡Mensaje enviado! Te responderemos lo antes posible.",
+        "error": "No se pudo enviar tu mensaje. Inténtalo de nuevo o escríbenos a u3.dev@icloud.com."
     },
     "footer": {
         "rights": "Todos los derechos reservados."
     },
     "clients": {
         "nav": { "instituciones": "Instituciones", "negocios": "Negocios", "contacto": "Contacto" },
-        "servicesTitle": "Qué puedo hacer",
+        "servicesTitle": "Qué podemos hacer",
         "whatsapp": { "label": "Escribir por WhatsApp" },
         "home": {
             "h1": "Apps web que dejan rastro",
@@ -303,7 +303,7 @@
                 { "title": "Sitios institucionales", "desc": "Sitios con la información de tu institución o carrera, en español y en inglés si lo necesitas." },
                 { "title": "Reportes con evidencia", "desc": "Reportes desde el móvil con foto como respaldo y un historial para revisar." }
             ],
-            "proofTitle": "Proyectos que lo respaldan",
+            "proofTitle": "Partners que lo respaldan",
             "proof": [
                 { "name": "Parque Informático", "desc": "Sistema de gestión de activos informáticos para el GPMS en Morona Santiago: activos, custodios, ubicaciones y usuarios, con historial completo de traspasos y páginas de consulta pública.", "href": "https://informaticpark.systempwa.workers.dev/login" },
                 { "name": "tims, carrera de TI de la ESPOCH", "desc": "Sitio oficial de la carrera de Ingeniería en Tecnologías de la Información de la ESPOCH, sede Morona Santiago, con secciones de horarios, club, consejo estudiantil y docentes en español e inglés.", "href": "https://timacas.vercel.app" },
@@ -321,7 +321,7 @@
                 { "title": "Catálogo con pedido por WhatsApp", "desc": "Tus productos a la vista y el pedido llega a tu WhatsApp." },
                 { "title": "Sistema a medida", "desc": "Inventario, citas o cobros, según cómo trabaja tu negocio." }
             ],
-            "proofTitle": "Productos propios",
+            "proofTitle": "Partners",
             "proof": [
                 { "name": "Planner", "desc": "Planificador de tareas con temporizadores visuales, horario de clases y planificación del día.", "href": "https://planner-etr.pages.dev" },
                 { "name": "Contacts", "desc": "SaaS de gestión de contactos con Go, SvelteKit y PostgreSQL.", "href": "https://contacts-9m7.pages.dev" },

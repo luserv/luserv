@@ -51,7 +51,7 @@ for (const [from, to] of [['/es-ES', '/es'], ['/en-US', '/en']]) {
 
 for (const [path, lang, title, header] of [
   ['/es', 'es', 'trace | Desarrollo web en Macas, Ecuador', 'en'],
-  ['/en', 'en', 'trace | Web Application Developer by Vidal', 'es']
+  ['/en', 'en', 'trace | Web applications that leave a trace', 'es']
 ]) {
   await check(`page ${path}`, async () => {
     const html = await page(path, { 'accept-language': header, cookie: `locale=${header === 'en' ? 'en-US' : 'es-ES'}` });
@@ -116,7 +116,9 @@ await check('structured data', async () => {
   assert.equal(business.address.addressRegion, 'Morona Santiago');
   assert.equal(business.address.addressCountry, 'EC');
   assert.equal(business.address.streetAddress, undefined);
-  assert.equal(business.founder['@id'], 'https://treis.cc/#person');
+  assert.equal(business.founder, undefined);
+  assert.equal(graph.find((n) => n['@type'] === 'Person'), undefined, 'no Person node');
+  assert.equal(graph.find((n) => n['@type'] === 'WebSite').publisher['@id'], 'https://treis.cc/#business');
 });
 
 await check('sitemap', async () => {

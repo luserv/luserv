@@ -1,21 +1,21 @@
-<h1 align="center">trace, by Vidal</h1>
+<h1 align="center">trace</h1>
 
 <p align="center">
   Web apps that leave a trace: reliable data and a clear history of every change, built with Go, SvelteKit and PostgreSQL, from the model to production.
 </p>
 
 <p align="center">
-  <a href="https://treis.cc"><img src="https://img.shields.io/badge/Portfolio-treis.cc-1793d1?style=for-the-badge&logo=svelte&logoColor=white&labelColor=0e0e10" alt="Portfolio"/></a>
+  <a href="https://treis.cc"><img src="https://img.shields.io/badge/Website-treis.cc-1793d1?style=for-the-badge&logo=svelte&logoColor=white&labelColor=0e0e10" alt="Website"/></a>
   <a href="mailto:u3.dev@icloud.com"><img src="https://img.shields.io/badge/Email-u3.dev%40icloud.com-1793d1?style=for-the-badge&logo=icloud&logoColor=white&labelColor=0e0e10" alt="Email"/></a>
 </p>
 
-## About me
+## About trace
 
-- I build products end to end: frontend, API, database and deployment.
-- I started with offline-first apps (React Native + Electron + SQLite) and scaled them to the web with Go, SvelteKit and PostgreSQL.
-- Latest project: [**Clean Classroom Reporter**](https://clean-classroom-reporter.pages.dev), classroom cleaning reports with photo evidence.
+- trace builds products end to end: frontend, API, database and deployment, from Macas, Ecuador.
+- It started with offline-first apps (React Native + Electron + SQLite) and scaled them to the web with Go, SvelteKit and PostgreSQL.
+- Latest partner: [**Clean Classroom Reporter**](https://clean-classroom-reporter.pages.dev), classroom cleaning reports with photo evidence.
 
-## Projects
+## Partners
 
 ### Live
 
@@ -87,7 +87,7 @@ Chiro, Contacts and Planner deploy the frontend on Cloudflare, the API on Vercel
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" alt="Linux"/>
 </p>
 
-## Find me
+## Find us
 
 <p>
   <a href="https://www.instagram.com/luser.v2/"><img src="https://img.shields.io/badge/Instagram-luser.v2-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram"/></a>
@@ -96,4 +96,4 @@ Chiro, Contacts and Planner deploy the frontend on Cloudflare, the API on Vercel
 
 ---
 
-<sub>This repository is also the source of my portfolio, built with SvelteKit 5, Threlte and Tailwind CSS 4. Run it locally with `pnpm install` and `pnpm dev`.</sub>
+<sub>This repository is the source of the trace website, built with SvelteKit 5, Threlte and Tailwind CSS 4. Run it locally with `pnpm install` and `pnpm dev`.</sub>

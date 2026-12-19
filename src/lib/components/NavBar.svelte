@@ -26,7 +26,7 @@
 
 <header class="navbar {scrolled ? 'scrolled' : 'not-scrolled'}">
   <div class="inner">
-    <a href={home} class="logo" aria-label="trace, by Vidal">
+    <a href={home} class="logo" aria-label="trace">
       <TraceMark />
       <span>trace<span class="dot">.</span></span>
     </a>
